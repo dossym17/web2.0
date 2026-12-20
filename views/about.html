@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub - About</title>
+  <link rel="stylesheet" href="/public/style.css">
+  <script src="/public/live-server.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">MOVIEHUB</a>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/about" class="active">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <form action="/search" method="GET" class="search-form">
+        <input type="search" name="q" placeholder="Search titles" aria-label="Search titles" required>
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>About MovieHub</h1>
+        <p>Who we are and what we are building</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">The Project</h2>
+        <p class="text">
+          MovieHub is a web catalog of movies and TV series. Our goal is to make it easy to
+          discover new titles and decide what to watch next. Each title shows its type
+          (movie or series), genre, release year and rating.
+        </p>
+        <p class="text">
+          The first version used only the built-in Node.js modules http, fs and path. Now the
+          server runs on Express, with title search, a page for each title and a contact form.
+          In the next assignments we plan to add a database, user accounts and a watchlist.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Technologies</h2>
+        <div class="card-grid">
+          <div class="card">
+            <div class="icon">🟩</div>
+            <h3>Node.js &amp; Express</h3>
+            <p>Express runs the server, handles the routes and uses middleware.</p>
+          </div>
+          <div class="card">
+            <div class="icon">📂</div>
+            <h3>fs &amp; path</h3>
+            <p>Contact messages are saved to a JSON file, and path builds the file paths.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🎨</div>
+            <h3>HTML &amp; CSS</h3>
+            <p>A dark, cinema-style design that works on desktop and mobile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">The Team</h2>
+        <p class="text">We are three students from group IT-2507 who love movies and web development.</p>
+        <div class="card-grid">
+          <div class="card team-card">
+            <div class="avatar">DS</div>
+            <h3>Dosymzhan Sansyzbay</h3>
+            <p>Group IT-2507</p>
+          </div>
+          <div class="card team-card">
+            <div class="avatar">MD</div>
+            <h3>Meiram Dosym</h3>
+            <p>Group IT-2507</p>
+          </div>
+          <div class="card team-card">
+            <div class="avatar">NY</div>
+            <h3>Nurtas Yerkebay</h3>
+            <p>Group IT-2507</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MovieHub · Team IT-2507</p>
+    </div>
+  </footer>
+</body>
+</html>

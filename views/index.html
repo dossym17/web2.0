@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHub - Home</title>
+  <link rel="stylesheet" href="/public/style.css">
+  <script src="/public/live-server.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">MOVIEHUB</a>
+      <nav class="nav">
+        <a href="/" class="active">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <form action="/search" method="GET" class="search-form">
+        <input type="search" name="q" placeholder="Search titles" aria-label="Search titles" required>
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Welcome to <span>MovieHub</span></h1>
+        <p>Your catalog of movies and TV series. Discover new titles, read short descriptions and check ratings, all in one place.</p>
+        <a href="/about" class="btn">Learn More</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">About the Project</h2>
+        <p class="text">
+          MovieHub is a Movies &amp; TV Series Catalog. It helps people find something to watch:
+          every title has a genre, a release year and a rating. The site is the base of our
+          final project and runs on Node.js with Express.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="movie-grid">
+          <!-- MOVIE_CARDS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Planned Features</h2>
+        <div class="card-grid">
+          <div class="card">
+            <div class="icon">🔍</div>
+            <h3>Search &amp; Filters</h3>
+            <p>Title search already works. Filters by genre, year and rating come next.</p>
+          </div>
+          <div class="card">
+            <div class="icon">⭐</div>
+            <h3>Ratings &amp; Reviews</h3>
+            <p>Users can rate titles and leave short reviews.</p>
+          </div>
+          <div class="card">
+            <div class="icon">❤️</div>
+            <h3>Watchlist</h3>
+            <p>Save titles you want to watch later in a personal list.</p>
+          </div>
+          <div class="card">
+            <div class="icon">👤</div>
+            <h3>User Accounts</h3>
+            <p>Sign up and log in to keep your watchlist and reviews.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Our Team</h2>
+        <div class="card-grid">
+          <div class="card team-card">
+            <div class="avatar">DS</div>
+            <h3>Dosymzhan Sansyzbay</h3>
+            <p>Group IT-2507</p>
+          </div>
+          <div class="card team-card">
+            <div class="avatar">MD</div>
+            <h3>Meiram Dosym</h3>
+            <p>Group IT-2507</p>
+          </div>
+          <div class="card team-card">
+            <div class="avatar">NY</div>
+            <h3>Nurtas Yerkebay</h3>
+            <p>Group IT-2507</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MovieHub · Team IT-2507</p>
+    </div>
+  </footer>
+</body>
+</html>

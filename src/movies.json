@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "type": "Movie",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "rating": "8.8",
+    "description": "A thief who steals secrets from dreams gets a new task: to plant an idea instead.",
+    "image": "/images/inception.jpg",
+    "imageAlt": "Inception (2010) official poster",
+    "icon": "🌀",
+    "tagline": "Dreams within dreams"
+  },
+  {
+    "id": 2,
+    "title": "Breaking Bad",
+    "type": "TV Series",
+    "year": 2008,
+    "genre": "Crime",
+    "rating": "9.5",
+    "description": "A chemistry teacher with a serious illness turns to crime to provide for his family.",
+    "image": "/images/breaking-bad.jpg",
+    "imageAlt": "Breaking Bad (2008) official poster",
+    "icon": "⚗️",
+    "tagline": "Chemistry is change"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "type": "Movie",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "rating": "8.7",
+    "description": "A team of explorers travels through a wormhole to find a new home for humanity.",
+    "image": "/images/interstellar.jpg",
+    "imageAlt": "Interstellar (2014) official poster",
+    "icon": "🚀",
+    "tagline": "Beyond the stars"
+  },
+  {
+    "id": 4,
+    "title": "Stranger Things",
+    "type": "TV Series",
+    "year": 2016,
+    "genre": "Horror",
+    "rating": "8.7",
+    "description": "A boy disappears in a small town, and his friends discover a dangerous hidden world.",
+    "image": "/images/stranger-things.jpg",
+    "imageAlt": "Stranger Things (2016) official poster",
+    "icon": "🔦",
+    "tagline": "The Upside Down awaits"
+  },
+  {
+    "id": 5,
+    "title": "The Dark Knight",
+    "type": "Movie",
+    "year": 2008,
+    "genre": "Action",
+    "rating": "9.0",
+    "description": "Batman faces the Joker, a criminal who wants to bring chaos to Gotham.",
+    "image": "/images/the-dark-knight.jpg",
+    "imageAlt": "The Dark Knight (2008) official poster",
+    "icon": "🦇",
+    "tagline": "Gotham needs a hero"
+  },
+  {
+    "id": 6,
+    "title": "Game of Thrones",
+    "type": "TV Series",
+    "year": 2011,
+    "genre": "Fantasy",
+    "rating": "9.2",
+    "description": "Noble families fight for the Iron Throne while an old threat returns in the north.",
+    "image": "/images/game-of-thrones.jpg",
+    "imageAlt": "Game of Thrones (2011) official poster",
+    "icon": "🐉",
+    "tagline": "Winter is coming"
+  }
+]
